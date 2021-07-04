@@ -2,7 +2,7 @@ Since the plugin will be installed in the default LADSPA plugin location, you ca
 
 ## Arch Linux
 
-You can install [`librnnoise-ladspa`](https://aur.archlinux.org/packages/librnnoise-ladspa/) from [AUR](https://wiki.archlinux.org/index.php/Arch_User_Repository).
+You can install [`noise-suppression-for-voice`](https://aur.archlinux.org/packages/noise-suppression-for-voice) from [AUR](https://wiki.archlinux.org/index.php/Arch_User_Repository).
 
 
 ## Fedora
